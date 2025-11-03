@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kutaro — Profil</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .lang-select {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #111;
+      color: #fff;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+    .lang-select select {
+      background: transparent;
+      color: inherit;
+      border: none;
+      outline: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <main class="profile-wrap">
+    <div class="profile-card">
+      <div class="avatar-wrap">
+        <img id="avatar" class="avatar" src="https://cdn.discordapp.com/embed/avatars/0.png" alt="avatar">
+        <div id="status-badge" class="status-badge offline"></div>
+      </div>
+
+      <div class="meta">
+        <h1 id="username">@Kutaro</h1>
+        <p id="description" class="description" data-i18n="description">Créateur · Dév · Gaming</p>
+        <p id="status-text" class="status-text" data-i18n="statusText">Chargement du statut...</p>
+
+        <div class="buttons">
+          <a id="discordLink" class="btn discord" target="_blank" rel="noopener">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/discord.svg" alt="Discord">
+            <span class="btn-text" data-i18n="discord">Discord</span>
+          </a>
+          <a class="btn epic-games" href="https://store.epicgames.com/u/ab3cb9c695754844a7b00def6277b806" target="_blank" rel="noopener">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/epicgames.svg" alt="epicgames">
+            <span class="btn-text" data-i18n="epic">Epic Games</span>
+          </a>
+          <a class="btn tiktok" href="https://www.tiktok.com/@Kutaro_09" target="_blank" rel="noopener">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/tiktok.svg" alt="TikTok">
+            <span class="btn-text" data-i18n="tiktok">TikTok</span>
+          </a>
+          <a class="btn youtube" href="https://www.youtube.com/@kutaro_rl1602" target="_blank" rel="noopener">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube">
+            <span class="btn-text" data-i18n="youtube">YouTube</span>
+          </a>
+          <a class="btn steam" href="https://steamcommunity.com/profiles/76561199782614239/" target="_blank" rel="noopener">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/steam.svg" alt="Steam">
+            <span class="btn-text" data-i18n="steam">Steam</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer" data-i18n="footer">© <span id="year"></span> Kutaro</footer>
+  </main>
+
+  <div class="lang-select">
+    🌍
+    <select id="language-select">
+      <option value="fr">FR</option>
+      <option value="en">EN</option>
+    </select>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
